@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Item" load_steps=4 format=3 uid="uid://cvv5p5s8anxyj"]
+
+[ext_resource type="Texture2D" uid="uid://s57xi8pfgp7p" path="res://sprites/tiles and related sprites/crops_spritesheet.png" id="1_0gmei"]
+[ext_resource type="Script" uid="uid://dbm4i2mfeib00" path="res://scripts/globals/item_resource.gd" id="2_gq0gf"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b86i5"]
+atlas = ExtResource("1_0gmei")
+region = Rect2(16, 32, 16, 16)
+
+[resource]
+script = ExtResource("2_gq0gf")
+icon = SubResource("AtlasTexture_b86i5")
+id = 2
+nombre = "Rabano"
+num = 1
+description = "Pozole"
+metadata/_custom_type_script = "uid://dbm4i2mfeib00"

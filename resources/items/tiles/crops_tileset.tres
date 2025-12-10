@@ -1,0 +1,85 @@
+[gd_resource type="TileSet" load_steps=3 format=3 uid="uid://d17nnp1111rll"]
+
+[ext_resource type="Texture2D" uid="uid://s57xi8pfgp7p" path="res://sprites/tiles and related sprites/crops_spritesheet.png" id="1_f2bwn"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_elw74"]
+resource_name = "Crops"
+texture = ExtResource("1_f2bwn")
+texture_region_size = Vector2i(32, 32)
+1:0/0 = 0
+1:0/0/custom_data_0 = [0, 1, 1]
+1:0/0/custom_data_2 = 160
+2:0/0 = 0
+2:0/0/custom_data_0 = [0, 1, 1]
+2:0/0/custom_data_1 = 1
+2:0/0/custom_data_2 = 160
+3:0/0 = 0
+3:0/0/custom_data_0 = [0, 1, 1, 2, 1]
+3:0/0/custom_data_1 = 2
+3:0/0/custom_data_2 = 160
+3:1/0 = 0
+3:1/0/custom_data_0 = [0, 1, 1, 4, 1]
+3:1/0/custom_data_1 = 2
+3:1/0/custom_data_2 = 160
+2:1/0 = 0
+2:1/0/custom_data_0 = [0, 1, 1]
+2:1/0/custom_data_1 = 1
+2:1/0/custom_data_2 = 160
+1:1/0 = 0
+1:1/0/custom_data_0 = [0, 1, 1]
+1:1/0/custom_data_2 = 160
+1:2/0 = 0
+1:2/0/custom_data_0 = [0, 1, 1]
+1:2/0/custom_data_2 = 160
+2:2/0 = 0
+2:2/0/custom_data_0 = [0, 1, 1]
+2:2/0/custom_data_1 = 1
+2:2/0/custom_data_2 = 160
+3:2/0 = 0
+3:2/0/custom_data_0 = [0, 1, 1, 4, 1]
+3:2/0/custom_data_1 = 2
+3:2/0/custom_data_2 = 160
+3:3/0 = 0
+3:3/0/custom_data_0 = [0, 1, 1, 2, 1]
+3:3/0/custom_data_1 = 2
+3:3/0/custom_data_2 = 160
+2:3/0 = 0
+2:3/0/custom_data_0 = [0, 1, 1]
+2:3/0/custom_data_1 = 1
+2:3/0/custom_data_2 = 160
+1:3/0 = 0
+1:3/0/custom_data_0 = [0, 1, 1]
+1:3/0/custom_data_2 = 160
+1:4/0 = 0
+1:4/0/custom_data_0 = [0, 1, 1]
+1:4/0/custom_data_2 = 160
+1:5/0 = 0
+1:5/0/custom_data_0 = [0, 1, 1]
+1:5/0/custom_data_2 = 160
+2:4/0 = 0
+2:4/0/custom_data_0 = [0, 1, 1]
+2:4/0/custom_data_1 = 1
+2:4/0/custom_data_2 = 160
+2:5/0 = 0
+2:5/0/custom_data_0 = [0, 1, 1]
+2:5/0/custom_data_1 = 1
+2:5/0/custom_data_2 = 160
+3:5/0 = 0
+3:5/0/custom_data_0 = [0, 1, 1, 2, 1]
+3:5/0/custom_data_1 = 2
+3:5/0/custom_data_2 = 160
+3:4/0 = 0
+3:4/0/custom_data_0 = [0, 1, 1, 4, 1]
+3:4/0/custom_data_1 = 2
+3:4/0/custom_data_2 = 160
+
+[resource]
+tile_shape = 1
+tile_size = Vector2i(32, 16)
+custom_data_layer_0/name = "plant_stats"
+custom_data_layer_0/type = 28
+custom_data_layer_1/name = "stage"
+custom_data_layer_1/type = 2
+custom_data_layer_2/name = "timer"
+custom_data_layer_2/type = 2
+sources/0 = SubResource("TileSetAtlasSource_elw74")

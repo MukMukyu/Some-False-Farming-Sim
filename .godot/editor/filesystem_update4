@@ -1,0 +1,11 @@
+res://scenes/Other/item_body.tscn
+res://resources/effects/animation_particle_ground.tres
+res://resources/items/tiles/thefarm_tileset.tres
+res://resources/items/tiles/crops_tileset.tres
+res://resources/items/nabo_item.tres
+res://resources/items/papa_item.tres
+res://resources/items/rabano_item.tres
+res://resources/items/durazno_item.tres
+res://resources/items/zanahoria_item.tres
+res://resources/items/lechuga_item.tres
+res://scripts/globals/item_sprite.gd

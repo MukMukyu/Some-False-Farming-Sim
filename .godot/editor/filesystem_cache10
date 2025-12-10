@@ -1,0 +1,90 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1765348091
+particles_interaction.gd::GDScript::606180491027944155::1765347911::0::1::::<>Node<><>0<>0<><>::
+README.md::TextFile::-1::1765347569::0::1::::<><><>0<>0<><>::
+::res://addons/::1765347911
+::res://addons/ridiculous_coding/::1765348019
+blip.gd::GDScript::2083663139398061403::1765347911::0::1::::<>Node2D<><>0<>1<><>::
+blip.png::CompressedTexture2D::9023907321475517740::1765347911::1765348019::1::::<><><>0<>0<>db1711b993c35916ac8a71e116eff90a<>res://.godot/imported/blip.png-7449238b2e7dcd337fbb9eec8c7b957e.ctex::
+blip.tscn::PackedScene::6538322640718417285::1765347911::0::1::::<><><>0<>0<><>::uid://4xlvlmovqshv::::res://addons/ridiculous_coding/blip.gd<>uid://d1tio2ceqgm7m::::res://addons/ridiculous_coding/blip.png<>uid://b2ood3lkcgpqb::::res://addons/ridiculous_coding/blip.wav<>uid://bvwnnnja1ur2i::::res://addons/ridiculous_coding/font.tres
+blip.wav::AudioStreamWAV::4311277633861190701::1765347911::1765348019::1::::<><><>0<>0<>e6af9cd1a774183dbbb5a6e2139c7ec0<>res://.godot/imported/blip.wav-b30aed86048a8d09a6b99458d730bd48.sample::
+boom.gd::GDScript::2626452441770389861::1765347911::0::1::::<>Node2D<><>0<>1<><>::
+boom.png::CompressedTexture2D::7999229798388025044::1765347911::1765348019::1::::<><><>0<>0<>9ad67bc376067c4f62f1de5b2eba7541<>res://.godot/imported/boom.png-8824a5a1f762eb053b72081ff54ed1ba.ctex::
+boom.tscn::PackedScene::6843633465002788314::1765347911::0::1::::<><><>0<>0<><>::uid://dl75e74oom1i3::::res://addons/ridiculous_coding/boom.png<>uid://b6841f7osi4rh::::res://addons/ridiculous_coding/boom.wav<>res://addons/ridiculous_coding/boom.gd<>uid://bvwnnnja1ur2i::::res://addons/ridiculous_coding/font.tres
+boom.wav::AudioStreamWAV::4632206838498822877::1765347911::1765348019::1::::<><><>0<>0<>4389d5d9ab781b5e632f880c0b2150e1<>res://.godot/imported/boom.wav-8be8413d6a593a69a88c5aabb324258d.sample::
+dock.gd::GDScript::1561458054490097794::1765347911::0::1::::<>Control<><>0<>1<><>::
+dock.tscn::PackedScene::4697758706199453878::1765347911::0::1::::<><><>0<>0<><>::res://addons/ridiculous_coding/dock.gd<>uid://c3ltnrdrb2qmg::::res://addons/ridiculous_coding/under.png<>uid://g6lh6kjt0ynq::::res://addons/ridiculous_coding/fireworks.wav<>uid://dmvuvaqf5uhwi::::res://addons/ridiculous_coding/progress.png
+fireworks.wav::AudioStreamWAV::8862151449780033529::1765347911::1765348019::1::::<><><>0<>0<>863452bce0eb1a8a04616564a26bffe8<>res://.godot/imported/fireworks.wav-f51025571a3b9e32e6113159ed26c3be.sample::
+font.tres::FontFile::3906615943650166882::1765347911::0::1::::<><><>0<>0<><>::uid://coiaqb8xwuaic::::res://addons/ridiculous_coding/GravityBold8.ttf
+GravityBold8.ttf::FontFile::5772028877630708402::1765347911::1765348019::1::::<><><>0<>0<>deafb63bceacf5172922b1d08f53399c<>res://.godot/imported/GravityBold8.ttf-e67aa3e4866d0a81519c9b866a8f924b.fontdata::
+newline.gd::GDScript::2342055722092336389::1765347911::0::1::::<>Node2D<><>0<>1<><>::
+newline.png::CompressedTexture2D::4255520078947183939::1765347911::1765348019::1::::<><><>0<>0<>28f4df828a6ec77491c5a856026bbe3f<>res://.godot/imported/newline.png-03ec198c1b51eb116216995dcb893beb.ctex::
+newline.tscn::PackedScene::1552142951839160889::1765347911::0::1::::<><><>0<>0<><>::res://addons/ridiculous_coding/newline.gd<>uid://b1vn1823wqae2::::res://addons/ridiculous_coding/newline.png
+plugin.cfg::TextFile::-1::1765347911::0::1::::<><><>0<>0<><>::
+plugin.gd::GDScript::8336350772630645623::1765347911::0::1::::<>EditorPlugin<><>0<>1<><>::
+progress.png::CompressedTexture2D::8314659574235486316::1765347911::1765348019::1::::<><><>0<>0<>bb00aa2293dd6c3d8ffce6e69613c498<>res://.godot/imported/progress.png-7f475b7e84ff0c0c87db61c1f97b4978.ctex::
+under.png::CompressedTexture2D::7586647404456456032::1765347911::1765348019::1::::<><><>0<>0<>33207a50aa6a3cdf0210df5ea664892a<>res://.godot/imported/under.png-b737211ee1ab1b3c04a4062a02353851.ctex::
+::res://resources/::1765347911
+::res://resources/button groups/::1765347911
+selection_catalyst_groupbuttons.tres::ButtonGroup::5122149036755099207::1765347911::0::1::::<><><>0<>0<><>::
+selection_seeds_groupbuttons.tres::ButtonGroup::3429040119469062305::1765347911::0::1::::<><><>0<>0<><>::
+::res://resources/effects/::1765348028
+animation_particle_ground.tres::SpriteFrames::6529132369617259281::1765348028::0::1::::<><><>0<>0<><>::uid://dv3nyjj1xwsuy::::res://sprites/particle_sprite.png
+color_gradient_particle.tres::Gradient::5214656735310744188::1765347911::0::1::::<><><>0<>0<><>::
+scale_curve_particle.tres::Curve::1231882495996140388::1765347911::0::1::::<><><>0<>0<><>::
+::res://resources/items/::1765348029
+durazno_item.tres::Resource/Item::2168347366149390084::1765348029::0::1::::<><><>0<>0<><>::uid://s57xi8pfgp7p::::res://sprites/tiles and related sprites/crops_spritesheet.png<>uid://dbm4i2mfeib00::::res://scripts/globals/item_resource.gd
+lechuga_item.tres::Resource/Item::398924623418980653::1765348029::0::1::::<><><>0<>0<><>::uid://s57xi8pfgp7p::::res://sprites/tiles and related sprites/crops_spritesheet.png<>uid://dbm4i2mfeib00::::res://scripts/globals/item_resource.gd
+nabo_item.tres::Resource/Item::8079545515305387216::1765348028::0::1::::<><><>0<>0<><>::uid://s57xi8pfgp7p::::res://sprites/tiles and related sprites/crops_spritesheet.png<>uid://dbm4i2mfeib00::::res://scripts/globals/item_resource.gd
+papa_item.tres::Resource/Item::6001319748080319309::1765348028::0::1::::<><><>0<>0<><>::uid://s57xi8pfgp7p::::res://sprites/tiles and related sprites/crops_spritesheet.png<>uid://dbm4i2mfeib00::::res://scripts/globals/item_resource.gd
+rabano_item.tres::Resource/Item::6292008918318595997::1765348028::0::1::::<><><>0<>0<><>::uid://s57xi8pfgp7p::::res://sprites/tiles and related sprites/crops_spritesheet.png<>uid://dbm4i2mfeib00::::res://scripts/globals/item_resource.gd
+zanahoria_item.tres::Resource/Item::3828814586827028804::1765348029::0::1::::<><><>0<>0<><>::uid://s57xi8pfgp7p::::res://sprites/tiles and related sprites/crops_spritesheet.png<>uid://dbm4i2mfeib00::::res://scripts/globals/item_resource.gd
+::res://resources/items/tiles/::1765348028
+crops_tileset.tres::TileSet::9051045439257060341::1765348028::0::1::::<><><>0<>0<><>::uid://s57xi8pfgp7p::::res://sprites/tiles and related sprites/crops_spritesheet.png
+thefarm_tileset.tres::TileSet::7737158861699740293::1765348028::0::1::::<><><>0<>0<><>::uid://dmd00th5f3jn7::::res://sprites/tiles and related sprites/spritesheet.png
+::res://resources/sounds/::1765348019
+blip.wav::AudioStreamWAV::4899591864095649348::1765347911::1765348019::1::::<><><>0<>0<>56b4888cebc168ba15403bf5a755f19c<>res://.godot/imported/blip.wav-6b839f2d49c37992f01c7692c7241138.sample::
+crops_popout1.wav::AudioStreamWAV::8297323051638423315::1765347911::1765348019::1::::<><><>0<>0<>79704c4da58b5fd062870e81a60b0aa5<>res://.godot/imported/crops_popout1.wav-61959b0477e84cf9051bedd323908bcf.sample::
+crops_popout2.wav::AudioStreamWAV::1535056450030125017::1765347911::1765348019::1::::<><><>0<>0<>2d5d1e75c69abfcd46414c408ab19d49<>res://.godot/imported/crops_popout2.wav-55d867b17f8dbbe836b1e91898fbdba6.sample::
+crops_popout3.wav::AudioStreamWAV::7152468525839461218::1765347911::1765348019::1::::<><><>0<>0<>5253850e5b2e32653ebfebdd886aefba<>res://.godot/imported/crops_popout3.wav-a5e87407adba01cee9595f4992ba3283.sample::
+::res://scenes/::1765347911
+debug_console.tscn::PackedScene::6947637844238461530::1765347911::0::1::::<><><>0<>0<><>::
+::res://scenes/map/::1765347911
+thefarm.tscn::PackedScene::2868037991373246051::1765347911::0::1::::<><><>0<>0<><>::uid://dih641x3vw270::::res://resources/items/tiles/thefarm_tileset.tres<>uid://byw4xxolrm1r4::::res://scripts/yarn/gamemaster.gd<>uid://ceni33v6m682q::::res://scripts/yarn/farm_tiles.gd<>uid://cb2ntd4h0ut2s::::res://resources/sounds/blip.wav<>uid://d17nnp1111rll::::res://resources/items/tiles/crops_tileset.tres<>uid://bjvxjmtmxr03g::::res://scenes/player_related/farmer.tscn<>uid://dy4uln7bshnkg::::res://scripts/yarn/crops_tiles.gd<>uid://dvph6ckrc5p0m::::res://scripts/yarn/crops_2_tiles.gd<>uid://dwr7docwc3nq2::::res://scripts/yarn/crops_3_tiles.gd
+::res://scenes/Other/::1765348040
+item_body.tscn::PackedScene::7000420235554963000::1765348040::0::1::::<><><>0<>0<><>::uid://dk3xqcjq2vym6::::res://scripts/globals/item_sprite.gd
+::res://scenes/player_related/::1765347911
+farmer.tscn::PackedScene::3062885432457565018::1765347911::0::1::::<><><>0<>0<><>::uid://duhq1no3ha8f7::::res://scripts/player/farmer.gd<>uid://cnhkg6i7wviw3::::res://sprites/player related sprites/Chibi-character-template_skin0_part2_by_AxulArt.png<>uid://86bleaw0hr40::::res://scenes/player_related/tool/catalyst.tscn
+::res://scenes/player_related/tool/::1765347911
+catalyst.tscn::PackedScene::2380308122283326143::1765347911::0::1::::<><><>0<>0<><>::uid://bglwdfp6ko4a5::::res://sprites/player related sprites/arcane.png<>uid://ckn8sqlaltrbb::::res://scripts/player/tool/catalyst.gd<>uid://dmd00th5f3jn7::::res://sprites/tiles and related sprites/spritesheet.png<>uid://iahpaclwudje::::res://scripts/player/tool/estados_herramientas.gd<>uid://cu2s2xwopfls5::::res://scripts/player/tool/fertilizante_estado.gd<>uid://dh6rnjiugp3ps::::res://scripts/player/tool/pala_estado.gd<>uid://dalny5rvhgl0::::res://scripts/player/tool/azada_estado.gd<>uid://brmrxlvs463o7::::res://scripts/player/tool/plantar_estado.gd<>uid://cdwq2w57kbplh::::res://scripts/player/tool/selection_catalyst.gd<>uid://s57xi8pfgp7p::::res://sprites/tiles and related sprites/crops_spritesheet.png<>uid://bo4b138puwg8x::::res://resources/button groups/selection_seeds_groupbuttons.tres<>uid://b3lgc14kubre8::::res://sprites/player related sprites/catalyst_buttons.png
+selection_catalyst.tscn::PackedScene::3897398114292080863::1765347911::0::1::::<><><>0<>0<><>::uid://cdwq2w57kbplh::::res://scripts/player/tool/selection_catalyst.gd<>uid://b3lgc14kubre8::::res://sprites/player related sprites/catalyst_buttons.png<>uid://ce8hbtq8wf6t4::::res://resources/button groups/selection_catalyst_groupbuttons.tres
+::res://scripts/::1765347911
+::res://scripts/globals/::1765348029
+item_resource.gd::GDScript::7255999943808465295::1765347911::0::1::::Item<>Resource<><>0<>0<><>::
+item_sprite.gd::GDScript::7920378247823249199::1765348029::0::1::::SpriteItem<>Sprite2D<><>0<>0<><>::
+::res://scripts/player/::1765347911
+farmer.gd::GDScript::8578508176356558270::1765347911::0::1::::Jugador<>CharacterBody2D<><>0<>0<><>::
+::res://scripts/player/tool/::1765347911
+azada_estado.gd::GDScript::211258940860575567::1765347911::0::1::::<>EstadoHerramienta<><>0<>0<><>::
+catalyst.gd::GDScript::5503603377002801519::1765347911::0::1::::<>Sprite2D<><>0<>0<><>::
+EstadoHerramienta.gd::GDScript::6270755116578667800::1765347911::0::1::::EstadoHerramienta<>Node<><>0<>0<><>::
+estados_herramientas.gd::GDScript::561962558581785506::1765347911::0::1::::EstadosHerramientas<>Node<><>0<>0<><>::
+fertilizante_estado.gd::GDScript::6233498804490793606::1765347911::0::1::::<>EstadoHerramienta<><>0<>0<><>::
+pala_estado.gd::GDScript::7715635557105112024::1765347911::0::1::::<>EstadoHerramienta<><>0<>0<><>::
+plantar_estado.gd::GDScript::3605477431780798388::1765347911::0::1::::<>EstadoHerramienta<><>0<>0<><>::
+selection_catalyst.gd::GDScript::5029845100534499553::1765347911::0::1::::<>Control<><>0<>0<><>::
+::res://scripts/yarn/::1765347911
+crops_2_tiles.gd::GDScript::8664673933620313546::1765347911::0::1::::<>TileMapLayer<><>0<>0<><>::
+crops_3_tiles.gd::GDScript::8740460073505152303::1765347911::0::1::::<>TileMapLayer<><>0<>0<><>::
+crops_tiles.gd::GDScript::8904895969155170182::1765347911::0::1::::<>TileMapLayer<><>0<>0<><>::
+farm_tiles.gd::GDScript::5080970895433065986::1765347911::0::1::::<>TileMapLayer<><>0<>0<><>::
+gamemaster.gd::GDScript::4118172337832558231::1765347911::0::1::::<>Node2D<><>0<>0<><>::
+::res://sprites/::1765348019
+particle_sprite.png::CompressedTexture2D::8691863012377672488::1765347911::1765348019::1::::<><><>0<>0<>f77a7dccb8845d970f3885213b18b0fd<>res://.godot/imported/particle_sprite.png-09156e3eef91c41c2f60136d6c737a08.ctex::
+::res://sprites/player related sprites/::1765348019
+arcane.png::CompressedTexture2D::2831603319249792066::1765347911::1765348019::1::::<><><>0<>0<>2a472fe11ad8df049b85b5d3023be629<>res://.godot/imported/arcane.png-66436362a6fb32357005aeb9865ce47e.ctex::
+catalyst_buttons.png::CompressedTexture2D::4374785745284645813::1765347911::1765348019::1::::<><><>0<>0<>4b3d78b66cf903be876a0b9371f25d0a<>res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex::
+Chibi-character-template_skin0_part2_by_AxulArt.png::CompressedTexture2D::5700366505716593712::1765347911::1765348019::1::::<><><>0<>0<>25bd707f9bbb35edc02148dbe1f070d8<>res://.godot/imported/Chibi-character-template_skin0_part2_by_AxulArt.png-9a681a7183368e3e25f988097e240113.ctex::
+::res://sprites/tiles and related sprites/::1765348019
+crops_spritesheet.png::CompressedTexture2D::1327315006988529835::1765347911::1765348019::1::::<><><>0<>0<>ab7cf7f60e68132f2e85ec55ff3541f1<>res://.godot/imported/crops_spritesheet.png-47bf2a0f7a40184753644e5c0b60dd43.ctex::
+spritesheet.png::CompressedTexture2D::8009284887792794542::1765347911::1765348019::1::::<><><>0<>0<>3e0fb3e430df3e4c8ad58a85b200ad5d<>res://.godot/imported/spritesheet.png-0b0380b6e191a5b961214a74e0a8fd85.ctex::

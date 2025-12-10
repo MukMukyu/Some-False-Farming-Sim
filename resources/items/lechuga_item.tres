@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Item" load_steps=4 format=3 uid="uid://fxih3gkgy2r6"]
+
+[ext_resource type="Texture2D" uid="uid://s57xi8pfgp7p" path="res://sprites/tiles and related sprites/crops_spritesheet.png" id="1_7puth"]
+[ext_resource type="Script" uid="uid://dbm4i2mfeib00" path="res://scripts/globals/item_resource.gd" id="2_qdmr2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ypt64"]
+atlas = ExtResource("1_7puth")
+region = Rect2(16, 80, 16, 16)
+
+[resource]
+script = ExtResource("2_qdmr2")
+icon = SubResource("AtlasTexture_ypt64")
+id = 5
+nombre = "Lechuga"
+num = 1
+description = "Soy vegano."
+metadata/_custom_type_script = "uid://dbm4i2mfeib00"

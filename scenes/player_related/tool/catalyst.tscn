@@ -1,0 +1,596 @@
+[gd_scene load_steps=75 format=3 uid="uid://86bleaw0hr40"]
+
+[ext_resource type="Texture2D" uid="uid://bglwdfp6ko4a5" path="res://sprites/player related sprites/arcane.png" id="1_aomip"]
+[ext_resource type="Script" uid="uid://ckn8sqlaltrbb" path="res://scripts/player/tool/catalyst.gd" id="2_qmchb"]
+[ext_resource type="Texture2D" uid="uid://dmd00th5f3jn7" path="res://sprites/tiles and related sprites/spritesheet.png" id="3_cocqd"]
+[ext_resource type="Script" uid="uid://iahpaclwudje" path="res://scripts/player/tool/estados_herramientas.gd" id="4_rus5u"]
+[ext_resource type="Script" uid="uid://cu2s2xwopfls5" path="res://scripts/player/tool/fertilizante_estado.gd" id="5_7auv2"]
+[ext_resource type="Script" uid="uid://dh6rnjiugp3ps" path="res://scripts/player/tool/pala_estado.gd" id="6_y84rl"]
+[ext_resource type="Script" uid="uid://dalny5rvhgl0" path="res://scripts/player/tool/azada_estado.gd" id="7_jn4ia"]
+[ext_resource type="Script" uid="uid://brmrxlvs463o7" path="res://scripts/player/tool/plantar_estado.gd" id="8_xv8h5"]
+[ext_resource type="Script" uid="uid://cdwq2w57kbplh" path="res://scripts/player/tool/selection_catalyst.gd" id="9_ofq2y"]
+[ext_resource type="Texture2D" uid="uid://s57xi8pfgp7p" path="res://sprites/tiles and related sprites/crops_spritesheet.png" id="10_yyhbm"]
+[ext_resource type="ButtonGroup" uid="uid://bo4b138puwg8x" path="res://resources/button groups/selection_seeds_groupbuttons.tres" id="11_xdw7w"]
+[ext_resource type="Texture2D" uid="uid://b3lgc14kubre8" path="res://sprites/player related sprites/catalyst_buttons.png" id="12_palgp"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_gy480"]
+font_size = 9
+
+[sub_resource type="Animation" id="Animation_nagdl"]
+length = 0.001
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Scroll:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(-222.5, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+
+[sub_resource type="Animation" id="Animation_fmlxy"]
+resource_name = "close bag"
+length = 0.4
+step = 0.1
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Scroll:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(0, -0.0319795, -18.5, 0, 0, -226, -0.2, 405.5, 0, 0),
+"times": PackedFloat32Array(0, 0.4)
+}
+
+[sub_resource type="Animation" id="Animation_kpwlj"]
+resource_name = "open bag"
+length = 0.4
+step = 0.1
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Scroll:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 0, 0),
+"points": PackedFloat32Array(-223.5, -0.25, 0, 0.1, 28.5, 28.5, -0.06733468, -19, 0.06802049, -1, 0, -0.0319795, -18.5, 0, 0),
+"times": PackedFloat32Array(0, 0.2, 0.4)
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_fmlxy"]
+_data = {
+&"RESET": SubResource("Animation_nagdl"),
+&"close bag": SubResource("Animation_fmlxy"),
+&"open bag": SubResource("Animation_kpwlj")
+}
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aomip"]
+atlas = ExtResource("10_yyhbm")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_nagdl"]
+load_path = "res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_poolw"]
+atlas = SubResource("CompressedTexture2D_nagdl")
+region = Rect2(128, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vk175"]
+atlas = SubResource("CompressedTexture2D_nagdl")
+region = Rect2(128, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_om0w5"]
+atlas = SubResource("CompressedTexture2D_nagdl")
+region = Rect2(144, 16, 16, 16)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_3clke"]
+load_path = "res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rb5ov"]
+atlas = SubResource("CompressedTexture2D_3clke")
+region = Rect2(144, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kpwlj"]
+atlas = ExtResource("10_yyhbm")
+region = Rect2(0, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d2xph"]
+atlas = SubResource("CompressedTexture2D_3clke")
+region = Rect2(144, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ujij3"]
+atlas = ExtResource("10_yyhbm")
+region = Rect2(0, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hv3pq"]
+atlas = ExtResource("10_yyhbm")
+region = Rect2(0, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2gu21"]
+atlas = ExtResource("10_yyhbm")
+region = Rect2(0, 64, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hwl0d"]
+atlas = ExtResource("10_yyhbm")
+region = Rect2(0, 80, 16, 16)
+
+[sub_resource type="Animation" id="Animation_7old6"]
+length = 0.001
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Catalyst_Buttons:position:y")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(364, -0.20000501, 0, 0.20000501, 0),
+"times": PackedFloat32Array(0)
+}
+
+[sub_resource type="Animation" id="Animation_74fxf"]
+resource_name = "active"
+length = 0.40001002
+step = 0.1
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Catalyst_Buttons:position:y")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 3),
+"points": PackedFloat32Array(364, -0.20000501, 0, 0.20809133, -146, 289, -0.09191868, -9, 0.09191868, 9),
+"times": PackedFloat32Array(0, 0.40001002)
+}
+
+[sub_resource type="Animation" id="Animation_si5r5"]
+resource_name = "inactive"
+length = 0.40001002
+step = 0.1
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Catalyst_Buttons:position:y")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(2, 0),
+"points": PackedFloat32Array(289, 0, 0, 0.20474324, -77, 364, -0.09526679, -2, 0.004733205, 82),
+"times": PackedFloat32Array(0, 0.40001002)
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_otymj"]
+_data = {
+&"RESET": SubResource("Animation_7old6"),
+&"active": SubResource("Animation_74fxf"),
+&"inactive": SubResource("Animation_si5r5")
+}
+
+[sub_resource type="ButtonGroup" id="ButtonGroup_f3bc6"]
+
+[sub_resource type="InputEventKey" id="InputEventKey_hhfa4"]
+keycode = 49
+
+[sub_resource type="Shortcut" id="Shortcut_a4cc7"]
+events = [SubResource("InputEventKey_hhfa4")]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dxgta"]
+atlas = ExtResource("12_palgp")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_nt6td"]
+load_path = "res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_si5r5"]
+atlas = SubResource("CompressedTexture2D_nt6td")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_7old6"]
+load_path = "res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_74fxf"]
+atlas = SubResource("CompressedTexture2D_7old6")
+region = Rect2(0, 64, 32, 32)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_hhfa4"]
+load_path = "res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a4cc7"]
+atlas = SubResource("CompressedTexture2D_hhfa4")
+region = Rect2(0, 96, 32, 32)
+
+[sub_resource type="InputEventKey" id="InputEventKey_kpwlj"]
+keycode = 50
+
+[sub_resource type="Shortcut" id="Shortcut_nagdl"]
+events = [SubResource("InputEventKey_kpwlj")]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_otymj"]
+load_path = "res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4amlo"]
+atlas = SubResource("CompressedTexture2D_otymj")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_p27nq"]
+load_path = "res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6atej"]
+atlas = SubResource("CompressedTexture2D_p27nq")
+region = Rect2(64, 32, 32, 32)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_alx8w"]
+load_path = "res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vjb5j"]
+atlas = SubResource("CompressedTexture2D_alx8w")
+region = Rect2(64, 64, 32, 32)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_kpwlj"]
+load_path = "res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nagdl"]
+atlas = SubResource("CompressedTexture2D_kpwlj")
+region = Rect2(64, 96, 32, 32)
+
+[sub_resource type="InputEventKey" id="InputEventKey_fmlxy"]
+keycode = 51
+
+[sub_resource type="Shortcut" id="Shortcut_3clke"]
+events = [SubResource("InputEventKey_fmlxy")]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ps7g3"]
+load_path = "res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7w7r4"]
+atlas = SubResource("CompressedTexture2D_ps7g3")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_gtnrt"]
+load_path = "res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_58evt"]
+atlas = SubResource("CompressedTexture2D_gtnrt")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ncslc"]
+load_path = "res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3q1ry"]
+atlas = SubResource("CompressedTexture2D_ncslc")
+region = Rect2(32, 64, 32, 32)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_fmlxy"]
+load_path = "res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3clke"]
+atlas = SubResource("CompressedTexture2D_fmlxy")
+region = Rect2(32, 96, 32, 32)
+
+[sub_resource type="InputEventKey" id="InputEventKey_ujij3"]
+keycode = 52
+
+[sub_resource type="Shortcut" id="Shortcut_coxck"]
+events = [SubResource("InputEventKey_ujij3")]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_h6d3m"]
+load_path = "res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7e0ag"]
+atlas = SubResource("CompressedTexture2D_h6d3m")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_a8kdf"]
+load_path = "res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lfj30"]
+atlas = SubResource("CompressedTexture2D_a8kdf")
+region = Rect2(96, 32, 32, 32)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_pwcnn"]
+load_path = "res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uutjb"]
+atlas = SubResource("CompressedTexture2D_pwcnn")
+region = Rect2(96, 64, 32, 32)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ujij3"]
+load_path = "res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_coxck"]
+atlas = SubResource("CompressedTexture2D_ujij3")
+region = Rect2(96, 96, 32, 32)
+
+[node name="Catalyst" type="Sprite2D"]
+y_sort_enabled = true
+texture_filter = 1
+texture = ExtResource("1_aomip")
+hframes = 3
+vframes = 2
+script = ExtResource("2_qmchb")
+metadata/_edit_group_ = true
+
+[node name="Label" type="Label" parent="."]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -36.0
+offset_top = -39.0
+offset_right = 4.0
+offset_bottom = -16.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 8
+text = "Active: False"
+label_settings = SubResource("LabelSettings_gy480")
+horizontal_alignment = 1
+uppercase = true
+metadata/_edit_lock_ = true
+
+[node name="Selection" type="Sprite2D" parent="."]
+visible = false
+modulate = Color(1, 1, 1, 0.6117647)
+show_behind_parent = true
+top_level = true
+light_mask = 0
+texture_filter = 1
+texture = ExtResource("3_cocqd")
+hframes = 11
+vframes = 4
+frame = 33
+metadata/_edit_lock_ = true
+
+[node name="EstadoHerramientas" type="Node" parent="." node_paths=PackedStringArray("estado_actual")]
+script = ExtResource("4_rus5u")
+estado_actual = NodePath("Fertilizante")
+
+[node name="Fertilizante" type="Node" parent="EstadoHerramientas"]
+script = ExtResource("5_7auv2")
+
+[node name="Pala" type="Node" parent="EstadoHerramientas"]
+script = ExtResource("6_y84rl")
+
+[node name="Azada" type="Node" parent="EstadoHerramientas"]
+script = ExtResource("7_jn4ia")
+
+[node name="Plantar" type="Node" parent="EstadoHerramientas"]
+script = ExtResource("8_xv8h5")
+metadata/_custom_type_script = "uid://cvluokhkuxlhg"
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="SelectionMode" type="Control" parent="CanvasLayer"]
+texture_filter = 1
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("9_ofq2y")
+metadata/_edit_lock_ = true
+
+[node name="AnimationPlayerSeeds" type="AnimationPlayer" parent="CanvasLayer/SelectionMode"]
+libraries = {
+&"": SubResource("AnimationLibrary_fmlxy")
+}
+
+[node name="Scroll" type="ScrollContainer" parent="CanvasLayer/SelectionMode"]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = -222.5
+offset_top = -83.0
+offset_right = -127.5
+offset_bottom = 0.1875
+grow_vertical = 2
+scale = Vector2(2, 2)
+draw_focus_border = true
+horizontal_scroll_mode = 0
+
+[node name="Grid" type="GridContainer" parent="CanvasLayer/SelectionMode/Scroll"]
+layout_mode = 2
+columns = 3
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/SelectionMode/Scroll/Grid"]
+layout_mode = 2
+texture = SubResource("AtlasTexture_aomip")
+stretch_mode = 3
+
+[node name="Label" type="Label" parent="CanvasLayer/SelectionMode/Scroll/Grid"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 5
+text = "Nabo seeds: 0"
+
+[node name="Button" type="TextureButton" parent="CanvasLayer/SelectionMode/Scroll/Grid"]
+layout_mode = 2
+toggle_mode = true
+button_pressed = true
+button_group = ExtResource("11_xdw7w")
+texture_normal = SubResource("AtlasTexture_poolw")
+texture_pressed = SubResource("AtlasTexture_vk175")
+texture_hover = SubResource("AtlasTexture_om0w5")
+texture_disabled = SubResource("AtlasTexture_rb5ov")
+
+[node name="TextureRect2" type="TextureRect" parent="CanvasLayer/SelectionMode/Scroll/Grid"]
+layout_mode = 2
+texture = SubResource("AtlasTexture_kpwlj")
+stretch_mode = 3
+
+[node name="Label2" type="Label" parent="CanvasLayer/SelectionMode/Scroll/Grid"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 5
+text = "Potato seeds: 0"
+
+[node name="Button2" type="TextureButton" parent="CanvasLayer/SelectionMode/Scroll/Grid"]
+layout_mode = 2
+toggle_mode = true
+button_group = ExtResource("11_xdw7w")
+texture_normal = SubResource("AtlasTexture_poolw")
+texture_pressed = SubResource("AtlasTexture_vk175")
+texture_hover = SubResource("AtlasTexture_om0w5")
+texture_disabled = SubResource("AtlasTexture_d2xph")
+
+[node name="TextureRect3" type="TextureRect" parent="CanvasLayer/SelectionMode/Scroll/Grid"]
+layout_mode = 2
+texture = SubResource("AtlasTexture_ujij3")
+stretch_mode = 3
+
+[node name="Label3" type="Label" parent="CanvasLayer/SelectionMode/Scroll/Grid"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 5
+text = "Rabano seeds: 0"
+
+[node name="Button3" type="TextureButton" parent="CanvasLayer/SelectionMode/Scroll/Grid"]
+layout_mode = 2
+toggle_mode = true
+button_group = ExtResource("11_xdw7w")
+texture_normal = SubResource("AtlasTexture_poolw")
+texture_pressed = SubResource("AtlasTexture_vk175")
+texture_hover = SubResource("AtlasTexture_om0w5")
+texture_disabled = SubResource("AtlasTexture_d2xph")
+
+[node name="TextureRect4" type="TextureRect" parent="CanvasLayer/SelectionMode/Scroll/Grid"]
+layout_mode = 2
+texture = SubResource("AtlasTexture_hv3pq")
+stretch_mode = 3
+
+[node name="Label4" type="Label" parent="CanvasLayer/SelectionMode/Scroll/Grid"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 5
+text = "Peach seeds: 0"
+
+[node name="Button4" type="TextureButton" parent="CanvasLayer/SelectionMode/Scroll/Grid"]
+layout_mode = 2
+toggle_mode = true
+button_group = ExtResource("11_xdw7w")
+texture_normal = SubResource("AtlasTexture_poolw")
+texture_pressed = SubResource("AtlasTexture_vk175")
+texture_hover = SubResource("AtlasTexture_om0w5")
+texture_disabled = SubResource("AtlasTexture_d2xph")
+
+[node name="TextureRect5" type="TextureRect" parent="CanvasLayer/SelectionMode/Scroll/Grid"]
+layout_mode = 2
+texture = SubResource("AtlasTexture_2gu21")
+stretch_mode = 3
+
+[node name="Label5" type="Label" parent="CanvasLayer/SelectionMode/Scroll/Grid"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 5
+text = "Carrot seeds: 0"
+
+[node name="Button5" type="TextureButton" parent="CanvasLayer/SelectionMode/Scroll/Grid"]
+layout_mode = 2
+toggle_mode = true
+button_group = ExtResource("11_xdw7w")
+texture_normal = SubResource("AtlasTexture_poolw")
+texture_pressed = SubResource("AtlasTexture_vk175")
+texture_hover = SubResource("AtlasTexture_om0w5")
+texture_disabled = SubResource("AtlasTexture_d2xph")
+
+[node name="TextureRect6" type="TextureRect" parent="CanvasLayer/SelectionMode/Scroll/Grid"]
+layout_mode = 2
+texture = SubResource("AtlasTexture_hwl0d")
+stretch_mode = 3
+
+[node name="Label6" type="Label" parent="CanvasLayer/SelectionMode/Scroll/Grid"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 5
+text = "Lettuce seeds: 0"
+
+[node name="Button6" type="TextureButton" parent="CanvasLayer/SelectionMode/Scroll/Grid"]
+layout_mode = 2
+toggle_mode = true
+button_group = ExtResource("11_xdw7w")
+texture_normal = SubResource("AtlasTexture_poolw")
+texture_pressed = SubResource("AtlasTexture_vk175")
+texture_hover = SubResource("AtlasTexture_om0w5")
+texture_disabled = SubResource("AtlasTexture_d2xph")
+
+[node name="AnimationPlayerButtons" type="AnimationPlayer" parent="CanvasLayer/SelectionMode"]
+libraries = {
+&"": SubResource("AnimationLibrary_otymj")
+}
+
+[node name="Catalyst_Buttons" type="GridContainer" parent="CanvasLayer/SelectionMode"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -139.0
+offset_top = 4.0
+offset_right = 1.0
+offset_bottom = 36.0
+grow_horizontal = 2
+grow_vertical = 0
+scale = Vector2(2, 2)
+columns = 4
+
+[node name="Fertilizar_Button" type="TextureButton" parent="CanvasLayer/SelectionMode/Catalyst_Buttons"]
+layout_mode = 2
+toggle_mode = true
+button_pressed = true
+button_group = SubResource("ButtonGroup_f3bc6")
+shortcut = SubResource("Shortcut_a4cc7")
+texture_normal = SubResource("AtlasTexture_dxgta")
+texture_pressed = SubResource("AtlasTexture_si5r5")
+texture_hover = SubResource("AtlasTexture_74fxf")
+texture_disabled = SubResource("AtlasTexture_a4cc7")
+
+[node name="Pala_Button" type="TextureButton" parent="CanvasLayer/SelectionMode/Catalyst_Buttons"]
+layout_mode = 2
+toggle_mode = true
+button_group = SubResource("ButtonGroup_f3bc6")
+shortcut = SubResource("Shortcut_nagdl")
+texture_normal = SubResource("AtlasTexture_4amlo")
+texture_pressed = SubResource("AtlasTexture_6atej")
+texture_hover = SubResource("AtlasTexture_vjb5j")
+texture_disabled = SubResource("AtlasTexture_nagdl")
+
+[node name="Azada_Button" type="TextureButton" parent="CanvasLayer/SelectionMode/Catalyst_Buttons"]
+layout_mode = 2
+toggle_mode = true
+button_group = SubResource("ButtonGroup_f3bc6")
+shortcut = SubResource("Shortcut_3clke")
+texture_normal = SubResource("AtlasTexture_7w7r4")
+texture_pressed = SubResource("AtlasTexture_58evt")
+texture_hover = SubResource("AtlasTexture_3q1ry")
+texture_disabled = SubResource("AtlasTexture_3clke")
+
+[node name="Sembrar_Button" type="TextureButton" parent="CanvasLayer/SelectionMode/Catalyst_Buttons"]
+layout_mode = 2
+toggle_mode = true
+button_group = SubResource("ButtonGroup_f3bc6")
+shortcut = SubResource("Shortcut_coxck")
+texture_normal = SubResource("AtlasTexture_7e0ag")
+texture_pressed = SubResource("AtlasTexture_lfj30")
+texture_hover = SubResource("AtlasTexture_uutjb")
+texture_disabled = SubResource("AtlasTexture_coxck")
+
+[connection signal="tool_active" from="." to="EstadoHerramientas" method="_on_catalyst_tool_active"]
+[connection signal="tool_active" from="." to="CanvasLayer/SelectionMode" method="_on_catalyst_tool_active"]
+[connection signal="tool_inactive" from="." to="EstadoHerramientas" method="_on_catalyst_tool_inactive"]
+[connection signal="tool_inactive" from="." to="CanvasLayer/SelectionMode" method="_on_catalyst_tool_inactive"]
+[connection signal="toggled" from="CanvasLayer/SelectionMode/Scroll/Grid/Button" to="EstadoHerramientas/Plantar" method="_on_nabo_selected"]
+[connection signal="toggled" from="CanvasLayer/SelectionMode/Scroll/Grid/Button2" to="EstadoHerramientas/Plantar" method="_on_papa_selected"]
+[connection signal="toggled" from="CanvasLayer/SelectionMode/Scroll/Grid/Button3" to="EstadoHerramientas/Plantar" method="_on_rabano_selected"]
+[connection signal="toggled" from="CanvasLayer/SelectionMode/Scroll/Grid/Button4" to="EstadoHerramientas/Plantar" method="_on_durazno_selected"]
+[connection signal="toggled" from="CanvasLayer/SelectionMode/Scroll/Grid/Button5" to="EstadoHerramientas/Plantar" method="_on_zanahoria_selected"]
+[connection signal="toggled" from="CanvasLayer/SelectionMode/Scroll/Grid/Button6" to="EstadoHerramientas/Plantar" method="_on_lechuga_selected"]
+[connection signal="pressed" from="CanvasLayer/SelectionMode/Catalyst_Buttons/Fertilizar_Button" to="EstadoHerramientas" method="_on_fertilizar_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/SelectionMode/Catalyst_Buttons/Pala_Button" to="EstadoHerramientas" method="_on_pala_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/SelectionMode/Catalyst_Buttons/Azada_Button" to="EstadoHerramientas" method="_on_azada_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/SelectionMode/Catalyst_Buttons/Sembrar_Button" to="EstadoHerramientas" method="_on_sembrar_button_pressed"]
+[connection signal="toggled" from="CanvasLayer/SelectionMode/Catalyst_Buttons/Sembrar_Button" to="CanvasLayer/SelectionMode" method="_on_sembrar_button_toggled"]
