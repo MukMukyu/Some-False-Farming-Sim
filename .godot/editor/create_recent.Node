@@ -1,3 +1,5 @@
+CollisionShape2D
+Node
 Timer
 AudioStreamPlayer
 AnimatedSprite2D

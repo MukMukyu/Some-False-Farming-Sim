@@ -14,7 +14,7 @@
 script = ExtResource("1_t7tmx")
 
 [node name="AudioComboTimer" type="Timer" parent="."]
-wait_time = 3.0
+wait_time = 2.0
 one_shot = true
 
 [node name="AudioPlayerInteractions" type="AudioStreamPlayer" parent="."]
@@ -69,8 +69,10 @@ drag_top_margin = 0.16
 drag_right_margin = 0.08
 drag_bottom_margin = 0.16
 
-[connection signal="child_entered_tree" from="." to="." method="_on_child_entered_tree"]
+[node name="ItemPool" type="Node" parent="."]
+
 [connection signal="timeout" from="AudioComboTimer" to="." method="_on_audio_combo_timer_timeout"]
 [connection signal="timeout" from="TPSTimer" to="Floor/Crops" method="_on_tick"]
 [connection signal="timeout" from="TPSTimer" to="Floor/Crops2" method="_on_tick"]
 [connection signal="timeout" from="TPSTimer" to="Floor/Crops3" method="_on_tick"]
+[connection signal="child_entered_tree" from="ItemPool" to="." method="_on_child_entered_tree"]

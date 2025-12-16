@@ -9,7 +9,7 @@ extends TileMapLayer
 
 @onready var soil: TileMapLayer = get_parent()
 @onready var player: Jugador = get_tree().current_scene.find_child("Farmer")
-@onready var level: Node = get_tree().current_scene
+@onready var level: Node = get_tree().current_scene.find_child("ItemPool")
 @onready var stage_1: TileMapLayer = get_parent().find_child("Crops")
 
 

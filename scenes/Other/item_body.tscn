@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://c60b5sw4dse7i"]
+[gd_scene load_steps=5 format=3 uid="uid://c60b5sw4dse7i"]
 
 [ext_resource type="Script" uid="uid://dk3xqcjq2vym6" path="res://scripts/globals/item_sprite.gd" id="1_lk2c6"]
 
@@ -40,9 +40,6 @@ _data = {
 &"droping": SubResource("Animation_lk2c6")
 }
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_2f3j1"]
-radius = 16.03122
-
 [node name="Item" type="Sprite2D"]
 z_index = -1
 texture_filter = 1
@@ -53,12 +50,4 @@ libraries = {
 &"": SubResource("AnimationLibrary_x3sc4")
 }
 
-[node name="Area2D" type="Area2D" parent="."]
-collision_layer = 0
-input_pickable = false
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
-shape = SubResource("CircleShape2D_2f3j1")
-
 [connection signal="tree_entered" from="." to="." method="_on_tree_entered"]
-[connection signal="body_entered" from="Area2D" to="." method="_on_player_entered"]

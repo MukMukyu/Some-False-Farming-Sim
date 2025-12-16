@@ -32,6 +32,8 @@ var last_vel: Vector2
 	["Lechuga", 0],
 ]
 #endregion
+var area_hitbox: Rect2
+var global_pos_anterior: Vector2
 
 
 func _ready() -> void:
@@ -47,6 +49,10 @@ func _process(_delta: float) -> void:
 
 func _physics_process(_delta: float) -> void:
 	dir = get_iso_axis_input()
+	
+	if global_position != global_pos_anterior:
+		area_hitbox = Rect2(global_position + Vector2(-2, -2), Vector2(4, 4))
+		global_pos_anterior = global_position
 	
 	movement()
 	move_and_slide()

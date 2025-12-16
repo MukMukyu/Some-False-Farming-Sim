@@ -9,3 +9,9 @@ res://resources/items/durazno_item.tres
 res://resources/items/zanahoria_item.tres
 res://resources/items/lechuga_item.tres
 res://scripts/globals/item_sprite.gd
+res://scripts/player/farmer.gd
+res://scenes/player_related/farmer.tscn
+res://scenes/map/thefarm.tscn
+res://scripts/yarn/gamemaster.gd
+res://scripts/yarn/crops_3_tiles.gd
+res://scripts/globals/HitStopManager.gd
