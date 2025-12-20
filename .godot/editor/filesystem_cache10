@@ -24,8 +24,7 @@ plugin.cfg::TextFile::-1::1765347911::0::1::::<><><>0<>0<><>::
 plugin.gd::GDScript::8336350772630645623::1765347911::0::1::::<>EditorPlugin<><>0<>1<><>::
 progress.png::CompressedTexture2D::8314659574235486316::1765347911::1765348019::1::::<><><>0<>0<>bb00aa2293dd6c3d8ffce6e69613c498<>res://.godot/imported/progress.png-7f475b7e84ff0c0c87db61c1f97b4978.ctex::
 under.png::CompressedTexture2D::7586647404456456032::1765347911::1765348019::1::::<><><>0<>0<>33207a50aa6a3cdf0210df5ea664892a<>res://.godot/imported/under.png-b737211ee1ab1b3c04a4062a02353851.ctex::
-::res://base_maps/::1766194001
-test_terrain.jpg::CompressedTexture2D::6506868394153072929::1766181795::1766194023::1::::<><><>0<>0<>5548610d352d27f4813cccbba8b2a6e6<>res://.godot/imported/test_terrain.jpg-23f09f0a69f36d7ac6fc138e0ff4ea9a.ctex::
+::res://base_maps/::1766194031
 test_terrain.png::CompressedTexture2D::8396666830455156886::1766193651::1766194022::1::::<><><>0<>0<>b0c5e2eee322a0597900583360fdc960<>res://.godot/imported/test_terrain.png-be2617e2b5f3815decf21e2e8d678c4f.ctex::
 ::res://resources/::1765347911
 ::res://resources/button groups/::1765347911
@@ -52,8 +51,8 @@ crops_popout2.wav::AudioStreamWAV::1535056450030125017::1765347911::1765348019::
 crops_popout3.wav::AudioStreamWAV::7152468525839461218::1765347911::1765348019::1::::<><><>0<>0<>5253850e5b2e32653ebfebdd886aefba<>res://.godot/imported/crops_popout3.wav-a5e87407adba01cee9595f4992ba3283.sample::
 ::res://scenes/::1765347911
 debug_console.tscn::PackedScene::6947637844238461530::1765347911::0::1::::<><><>0<>0<><>::
-::res://scenes/map/::1766194022
-thefarm.tscn::PackedScene::2868037991373246051::1766194022::0::1::::<><><>0<>0<><>::uid://dih641x3vw270::::res://resources/items/tiles/thefarm_tileset.tres<>uid://byw4xxolrm1r4::::res://scripts/yarn/gamemaster.gd<>uid://ceni33v6m682q::::res://scripts/yarn/farm_tiles.gd<>uid://cb2ntd4h0ut2s::::res://resources/sounds/blip.wav<>uid://d17nnp1111rll::::res://resources/items/tiles/crops_tileset.tres<>uid://bjvxjmtmxr03g::::res://scenes/player_related/farmer.tscn<>uid://dy4uln7bshnkg::::res://scripts/yarn/crops_tiles.gd<>uid://drvn41tr0qm1c::::res://base_maps/test_terrain.png<>uid://dvph6ckrc5p0m::::res://scripts/yarn/crops_2_tiles.gd<>uid://dwr7docwc3nq2::::res://scripts/yarn/crops_3_tiles.gd
+::res://scenes/map/::1766194105
+thefarm.tscn::PackedScene::2868037991373246051::1766194105::0::1::::<><><>0<>0<><>::uid://dih641x3vw270::::res://resources/items/tiles/thefarm_tileset.tres<>uid://byw4xxolrm1r4::::res://scripts/yarn/gamemaster.gd<>uid://ceni33v6m682q::::res://scripts/yarn/farm_tiles.gd<>uid://cb2ntd4h0ut2s::::res://resources/sounds/blip.wav<>uid://d17nnp1111rll::::res://resources/items/tiles/crops_tileset.tres<>uid://bjvxjmtmxr03g::::res://scenes/player_related/farmer.tscn<>uid://dy4uln7bshnkg::::res://scripts/yarn/crops_tiles.gd<>uid://drvn41tr0qm1c::::res://base_maps/test_terrain.png<>uid://dvph6ckrc5p0m::::res://scripts/yarn/crops_2_tiles.gd<>uid://dwr7docwc3nq2::::res://scripts/yarn/crops_3_tiles.gd
 ::res://scenes/Other/::1765855747
 item_body.tscn::PackedScene::7000420235554963000::1765855747::0::1::::<><><>0<>0<><>::uid://dk3xqcjq2vym6::::res://scripts/globals/item_sprite.gd
 ::res://scenes/player_related/::1766191768
@@ -82,12 +81,25 @@ crops_3_tiles.gd::GDScript::8740460073505152303::1765852362::0::1::::<>TileMapLa
 crops_tiles.gd::GDScript::8904895969155170182::1765347911::0::1::::<>TileMapLayer<><>0<>0<><>::
 farm_tiles.gd::GDScript::5080970895433065986::1766193931::0::1::::<>TileMapLayer<><>0<>0<><>::
 gamemaster.gd::GDScript::4118172337832558231::1766193580::0::1::::<>Node2D<><>0<>0<><>::
-::res://sprites/::1765348019
+::res://sprites/::1766202510
 particle_sprite.png::CompressedTexture2D::8691863012377672488::1765347911::1765348019::1::::<><><>0<>0<>f77a7dccb8845d970f3885213b18b0fd<>res://.godot/imported/particle_sprite.png-09156e3eef91c41c2f60136d6c737a08.ctex::
 ::res://sprites/player related sprites/::1765348019
 arcane.png::CompressedTexture2D::2831603319249792066::1765347911::1765348019::1::::<><><>0<>0<>2a472fe11ad8df049b85b5d3023be629<>res://.godot/imported/arcane.png-66436362a6fb32357005aeb9865ce47e.ctex::
 catalyst_buttons.png::CompressedTexture2D::4374785745284645813::1765347911::1765348019::1::::<><><>0<>0<>4b3d78b66cf903be876a0b9371f25d0a<>res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex::
 Chibi-character-template_skin0_part2_by_AxulArt.png::CompressedTexture2D::5700366505716593712::1765347911::1765348019::1::::<><><>0<>0<>25bd707f9bbb35edc02148dbe1f070d8<>res://.godot/imported/Chibi-character-template_skin0_part2_by_AxulArt.png-9a681a7183368e3e25f988097e240113.ctex::
+::res://sprites/Texture/::1766202510
+TX Plant.png::CompressedTexture2D::496103384417284350::1766202510::1766202510::1::::<><><>0<>0<>39dbb110ccd0b95c534f1f9a2071351b<>res://.godot/imported/TX Plant.png-c603dc8e0b8c1412c30255b902c19cc3.ctex::
+TX Player.png::CompressedTexture2D::7838073738490899453::1766202510::1766202510::1::::<><><>0<>0<>d9370a08bdf617c64955d5aca9ea075d<>res://.godot/imported/TX Player.png-574a57e193468211eb89b8c1e43a2adc.ctex::
+TX Props.png::CompressedTexture2D::4976314801664596089::1766202510::1766202510::1::::<><><>0<>0<>47180d610a5132cac7b038e51ac084e7<>res://.godot/imported/TX Props.png-5d5a19d0af512a09709dcc61c05ef37c.ctex::
+TX Shadow Plant.png::CompressedTexture2D::6494394027566430179::1766202510::1766202510::1::::<><><>0<>0<>3781ea4284b46b8768e029fa304fd274<>res://.godot/imported/TX Shadow Plant.png-6158195a8e69157a88a77b7d3b0bc6b7.ctex::
+TX Shadow.png::CompressedTexture2D::5352634065592666126::1766202510::1766202510::1::::<><><>0<>0<>110e1b9eed3101b7a85dbc24928ceec0<>res://.godot/imported/TX Shadow.png-c3c75c425ac17be9f955bbb428c0d6cd.ctex::
+TX Struct.png::CompressedTexture2D::3997179285039295191::1766202510::1766202511::1::::<><><>0<>0<>cf1f5beebd2be064a88cdd52eb46a5c3<>res://.godot/imported/TX Struct.png-6a7b939e2393af1486c5040a4f087cfe.ctex::
+TX Tileset Grass.png::CompressedTexture2D::6558222583786164877::1766202510::1766202511::1::::<><><>0<>0<>7839427a276791839ea2133526d7cba9<>res://.godot/imported/TX Tileset Grass.png-0fb08f1682a367efce4f69c6e8f66aad.ctex::
+TX Tileset Stone Ground.png::CompressedTexture2D::8528881377323980091::1766202510::1766202511::1::::<><><>0<>0<>24f3ac60e5bad62e8c8806f9d67096c7<>res://.godot/imported/TX Tileset Stone Ground.png-41b999ba71d618e9f96d55224a12d755.ctex::
+TX Tileset Wall.png::CompressedTexture2D::6430440412568222255::1766202510::1766202511::1::::<><><>0<>0<>7204324b05de66739a09e959d8473605<>res://.godot/imported/TX Tileset Wall.png-e52056bd6db1423ad70b9680b28c2ae1.ctex::
+::res://sprites/Texture/Extra/::1766202510
+TX Plant with Shadow.png::CompressedTexture2D::5568014876168919996::1766202510::1766202510::1::::<><><>0<>0<>79b1b682679470644812f20f528213a1<>res://.godot/imported/TX Plant with Shadow.png-8f51268d715b6672ae2487bd778d9c81.ctex::
+TX Props with Shadow.png::CompressedTexture2D::7999460296949569073::1766202510::1766202510::1::::<><><>0<>0<>1c930267aa81d39eb0ee5985643b6012<>res://.godot/imported/TX Props with Shadow.png-bc7c539bfd83fadca4cc291799c45c6c.ctex::
 ::res://sprites/tiles and related sprites/::1765348019
 crops_spritesheet.png::CompressedTexture2D::1327315006988529835::1765347911::1765348019::1::::<><><>0<>0<>ab7cf7f60e68132f2e85ec55ff3541f1<>res://.godot/imported/crops_spritesheet.png-47bf2a0f7a40184753644e5c0b60dd43.ctex::
 spritesheet.png::CompressedTexture2D::8009284887792794542::1765347911::1765348019::1::::<><><>0<>0<>3e0fb3e430df3e4c8ad58a85b200ad5d<>res://.godot/imported/spritesheet.png-0b0380b6e191a5b961214a74e0a8fd85.ctex::
