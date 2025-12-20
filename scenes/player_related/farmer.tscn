@@ -131,3 +131,5 @@ y_sort_enabled = false
 [node name="AudioListener2D" type="AudioListener2D" parent="."]
 visible = false
 current = true
+
+[connection signal="ready" from="." to="Catalyst/CanvasLayer/SelectionMode" method="_on_farmer_ready"]

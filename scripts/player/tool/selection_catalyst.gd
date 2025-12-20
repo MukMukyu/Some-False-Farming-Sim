@@ -29,6 +29,7 @@ var is_sembrar_toggled: bool = false
 
 
 func _ready() -> void:
+	visible = true
 	animation_player_buttons.play("RESET")
 	animation_player_seeds.play("RESET")
 	for boton in botones_catalyst:

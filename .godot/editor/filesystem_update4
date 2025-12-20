@@ -1,4 +1,4 @@
-res://scenes/Other/item_body.tscn
+res://scenes/map/thefarm.tscn
 res://resources/effects/animation_particle_ground.tres
 res://resources/items/tiles/thefarm_tileset.tres
 res://resources/items/tiles/crops_tileset.tres
@@ -8,10 +8,9 @@ res://resources/items/rabano_item.tres
 res://resources/items/durazno_item.tres
 res://resources/items/zanahoria_item.tres
 res://resources/items/lechuga_item.tres
-res://scripts/globals/item_sprite.gd
-res://scripts/player/farmer.gd
-res://scenes/player_related/farmer.tscn
-res://scenes/map/thefarm.tscn
+res://scripts/yarn/farm_tiles.gd
 res://scripts/yarn/gamemaster.gd
-res://scripts/yarn/crops_3_tiles.gd
-res://scripts/globals/HitStopManager.gd
+res://scripts/player/tool/selection_catalyst.gd
+res://scenes/player_related/farmer.tscn
+res://scenes/player_related/tool/catalyst.tscn
+res://scripts/player/farmer.gd

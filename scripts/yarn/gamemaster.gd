@@ -2,6 +2,8 @@ extends Node2D
 
 @onready var audio_player_interactions: AudioStreamPlayer = $AudioPlayerInteractions
 @onready var audio_combo_timer: Timer = $AudioComboTimer
+@onready var player_farmer: Jugador = $Farmer
+@onready var floor_tilemap: TileMapLayer = $Floor
 
 var increase_pitch: float = 1.0
 var increase_timer: float = 3.0

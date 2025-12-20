@@ -73,26 +73,26 @@ _data = {
 atlas = ExtResource("10_yyhbm")
 region = Rect2(0, 0, 16, 16)
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_nagdl"]
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_aomip"]
 load_path = "res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex"
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_poolw"]
-atlas = SubResource("CompressedTexture2D_nagdl")
+atlas = SubResource("CompressedTexture2D_aomip")
 region = Rect2(128, 0, 16, 16)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_vk175"]
-atlas = SubResource("CompressedTexture2D_nagdl")
+atlas = SubResource("CompressedTexture2D_aomip")
 region = Rect2(128, 16, 16, 16)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_om0w5"]
-atlas = SubResource("CompressedTexture2D_nagdl")
+atlas = SubResource("CompressedTexture2D_aomip")
 region = Rect2(144, 16, 16, 16)
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_3clke"]
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_qmchb"]
 load_path = "res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex"
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_rb5ov"]
-atlas = SubResource("CompressedTexture2D_3clke")
+atlas = SubResource("CompressedTexture2D_qmchb")
 region = Rect2(144, 0, 16, 16)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_kpwlj"]
@@ -100,7 +100,7 @@ atlas = ExtResource("10_yyhbm")
 region = Rect2(0, 16, 16, 16)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_d2xph"]
-atlas = SubResource("CompressedTexture2D_3clke")
+atlas = SubResource("CompressedTexture2D_qmchb")
 region = Rect2(144, 0, 16, 16)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ujij3"]
@@ -184,25 +184,25 @@ events = [SubResource("InputEventKey_hhfa4")]
 atlas = ExtResource("12_palgp")
 region = Rect2(0, 0, 32, 32)
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_nt6td"]
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_cocqd"]
 load_path = "res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex"
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_si5r5"]
-atlas = SubResource("CompressedTexture2D_nt6td")
+atlas = SubResource("CompressedTexture2D_cocqd")
 region = Rect2(0, 32, 32, 32)
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_7old6"]
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_rus5u"]
 load_path = "res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex"
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_74fxf"]
-atlas = SubResource("CompressedTexture2D_7old6")
+atlas = SubResource("CompressedTexture2D_rus5u")
 region = Rect2(0, 64, 32, 32)
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_hhfa4"]
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_7auv2"]
 load_path = "res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex"
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_a4cc7"]
-atlas = SubResource("CompressedTexture2D_hhfa4")
+atlas = SubResource("CompressedTexture2D_7auv2")
 region = Rect2(0, 96, 32, 32)
 
 [sub_resource type="InputEventKey" id="InputEventKey_kpwlj"]
@@ -211,32 +211,32 @@ keycode = 50
 [sub_resource type="Shortcut" id="Shortcut_nagdl"]
 events = [SubResource("InputEventKey_kpwlj")]
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_otymj"]
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_y84rl"]
 load_path = "res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex"
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_4amlo"]
-atlas = SubResource("CompressedTexture2D_otymj")
+atlas = SubResource("CompressedTexture2D_y84rl")
 region = Rect2(64, 0, 32, 32)
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_p27nq"]
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_jn4ia"]
 load_path = "res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex"
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_6atej"]
-atlas = SubResource("CompressedTexture2D_p27nq")
+atlas = SubResource("CompressedTexture2D_jn4ia")
 region = Rect2(64, 32, 32, 32)
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_alx8w"]
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_xv8h5"]
 load_path = "res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex"
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_vjb5j"]
-atlas = SubResource("CompressedTexture2D_alx8w")
+atlas = SubResource("CompressedTexture2D_xv8h5")
 region = Rect2(64, 64, 32, 32)
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_kpwlj"]
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ofq2y"]
 load_path = "res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex"
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_nagdl"]
-atlas = SubResource("CompressedTexture2D_kpwlj")
+atlas = SubResource("CompressedTexture2D_ofq2y")
 region = Rect2(64, 96, 32, 32)
 
 [sub_resource type="InputEventKey" id="InputEventKey_fmlxy"]
@@ -245,32 +245,32 @@ keycode = 51
 [sub_resource type="Shortcut" id="Shortcut_3clke"]
 events = [SubResource("InputEventKey_fmlxy")]
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ps7g3"]
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_yyhbm"]
 load_path = "res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex"
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_7w7r4"]
-atlas = SubResource("CompressedTexture2D_ps7g3")
+atlas = SubResource("CompressedTexture2D_yyhbm")
 region = Rect2(32, 0, 32, 32)
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_gtnrt"]
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_xdw7w"]
 load_path = "res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex"
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_58evt"]
-atlas = SubResource("CompressedTexture2D_gtnrt")
+atlas = SubResource("CompressedTexture2D_xdw7w")
 region = Rect2(32, 32, 32, 32)
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ncslc"]
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_palgp"]
 load_path = "res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex"
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_3q1ry"]
-atlas = SubResource("CompressedTexture2D_ncslc")
+atlas = SubResource("CompressedTexture2D_palgp")
 region = Rect2(32, 64, 32, 32)
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_fmlxy"]
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_q6dj1"]
 load_path = "res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex"
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_3clke"]
-atlas = SubResource("CompressedTexture2D_fmlxy")
+atlas = SubResource("CompressedTexture2D_q6dj1")
 region = Rect2(32, 96, 32, 32)
 
 [sub_resource type="InputEventKey" id="InputEventKey_ujij3"]
@@ -279,32 +279,32 @@ keycode = 52
 [sub_resource type="Shortcut" id="Shortcut_coxck"]
 events = [SubResource("InputEventKey_ujij3")]
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_h6d3m"]
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_afmvr"]
 load_path = "res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex"
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_7e0ag"]
-atlas = SubResource("CompressedTexture2D_h6d3m")
+atlas = SubResource("CompressedTexture2D_afmvr")
 region = Rect2(96, 0, 32, 32)
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_a8kdf"]
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_r7qxj"]
 load_path = "res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex"
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_lfj30"]
-atlas = SubResource("CompressedTexture2D_a8kdf")
+atlas = SubResource("CompressedTexture2D_r7qxj")
 region = Rect2(96, 32, 32, 32)
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_pwcnn"]
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_rprfh"]
 load_path = "res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex"
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_uutjb"]
-atlas = SubResource("CompressedTexture2D_pwcnn")
+atlas = SubResource("CompressedTexture2D_rprfh")
 region = Rect2(96, 64, 32, 32)
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ujij3"]
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_pfneh"]
 load_path = "res://.godot/imported/catalyst_buttons.png-5281d43e99166ef4efdc000e68d65927.ctex"
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_coxck"]
-atlas = SubResource("CompressedTexture2D_ujij3")
+atlas = SubResource("CompressedTexture2D_pfneh")
 region = Rect2(96, 96, 32, 32)
 
 [node name="Catalyst" type="Sprite2D"]
@@ -369,6 +369,7 @@ metadata/_custom_type_script = "uid://cvluokhkuxlhg"
 [node name="CanvasLayer" type="CanvasLayer" parent="."]
 
 [node name="SelectionMode" type="Control" parent="CanvasLayer"]
+visible = false
 texture_filter = 1
 layout_mode = 3
 anchors_preset = 15
@@ -377,7 +378,6 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("9_ofq2y")
-metadata/_edit_lock_ = true
 
 [node name="AnimationPlayerSeeds" type="AnimationPlayer" parent="CanvasLayer/SelectionMode"]
 libraries = {
